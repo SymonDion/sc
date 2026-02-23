@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bleu Kids Primary School</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+body{
+    background:#f4f9ff;
+    color:#333;
+    scroll-behavior:smooth;
+}
+/* HEADER */
+header{
+    background:#0057b8;
+    color:white;
+    padding:15px 40px;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+header h1{
+    font-size:22px;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:500;
+}
+nav a:hover{
+    color:#ffd700;
+}
+nav button{
+    padding: 0.5rem;
+    border: none;
+    font-weight: bold;
+    background-color: #25D366;
+    color: white;
+    border-radius: 5px;
+}
+/* HERO */
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(0, 2, 5, 0.6),rgba(0, 23, 49, 0.6)),
+    url("img/images\ \(61\).jpeg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    flex-direction:column;
+    color:white;
+    text-align:center;
+    animation:fadeIn 2s ease-in;
+}
+.hero h2{
+    font-size:45px;
+}
+.hero button{
+    padding:12px 25px;
+    margin-top:20px;
+    border:none;
+    border-radius:5px;
+    background:#ffd700;
+    font-weight:bold;
+    font-size: 20px;
+    color: rgb(252, 4, 4);
+    cursor:pointer;
+    transition:0.3s;
+}
+.hero button:hover{
+    background:white;
+}
+/* SECTION */
+section{
+    padding:60px 40px;
+}
+section h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#fafbfc;
+}
+/* CARDS */
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+.card:hover{
+    transform:translateY(-5px);
+}
+/* FEES TABLE */
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+table, th, td{
+    border:1px solid #ccc;
+}
+th, td{
+    padding:12px;
+    text-align:center;
+}
+th{
+    background:#0057b8;
+    color:white;
+}
+/* GALLERY */
+.gallery img{
+    width:100%;
+    border-radius:10px;
+}
+/* CONTACT */
+form input, form textarea{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
+form button{
+    padding:10px 20px;
+    background:#0057b8;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+/* WHATSAPP */
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:15px;
+    border-radius:50%;
+    font-size:20px;
+    text-decoration:none;
+}
+/* FOOTER */
+footer{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+@media(max-width:768px){
+    .hero h2{
+        font-size:28px;
+    }
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Bleu Kids</h1><br>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#academics">Academics</a>
+<a href="#admissions">Admissions</a>
+<a href="#fees">Fees</a>
+<a href="#gallery">Gallery</a>
+<a href="contact.html">Contact</a>
+<button onclick="switchLanguage()">EN / CH</button>
+</nav>
+</header>
+<!-- HERO -->
+<section class="hero" id="home">
+<h2 id="heroText">Welcome to Bleu Kids Primary School</h2>
+<p id="heroSub">Building Bright Futures for Malawi</p>
+<button onclick="document.getElementById('admissions').scrollIntoView()">Enroll Now</button>
+</section>
+<!-- ABOUT -->
+<section id="about">
+<h2 id="aboutTitle">About Us</h2>
+<p id="aboutText">
+Bleu Kids Primary School is dedicated to providing quality education in a safe and nurturing environment.
+</p>
+</section>
+<!-- ACADEMICS -->
+<section id="academics">
+<h2>Academics</h2>
+<div class="card-container">
+<div class="card">Standards 1 - 8</div>
+<div class="card">Chichewa, English, Maths, Science</div>
+<div class="card">Sports & Music Programs</div>
+</div>
+</section>
+<!-- ADMISSIONS -->
+<section id="admissions">
+<h2>Admissions</h2>
+<p>Application Requirements:</p>
+<ul>
+<li>Birth Certificate</li>
+<li>Previous School Report</li>
+<li>2 Passport Photos</li>
+</ul>
+</section>
+<!-- FEES -->
+<section id="fees">
+<h2>School Fees (2026)</h2>
+<table>
+<tr>
+<th>Class</th>
+<th>Term Fee (MWK)</th>
+</tr>
+<tr>
+<td>Standard 1 - 4</td>
+<td>120,000</td>
+</tr>
+<tr>
+<td>Standard 5 - 8</td>
+<td>150,000</td>
+</tr>
+</table>
+</section>
+<!-- GALLERY -->
+<section id="gallery">
+<h2>School Uniform</h2>
+<div class="card-container gallery">
+<img src="img/images (58).jpeg">
+<img src="img/images (62).jpeg">
+</div>
+</section>
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact Us</h2>
+<p>Phone: 0991234567</p>
+<p>Email: bleukids@gmail.com</p>
+
+</section>
+<footer>
+<p>© 2026 Bleu Kids Primary School | Malawi</p>
+</footer>
+<!-- WHATSAPP BUTTON -->
+<a class="whatsapp" 
+href="https://wa.me/265991234567?
+text=Hello%20Bleu%20Kids%20Primary%20School%2C%20I%20would%20like%20more%20information%20about%20admissions." 
+target="_blank">💬</a>
+<script>
+let currentLang = "en";
+function switchLanguage(){
+    if(currentLang === "en"){
+        document.getElementById("heroText").innerText = "Takulandirani ku Bleu Kids Primary School";
+        document.getElementById("heroSub").innerText = "Kumanga Tsogolo Labwino la Ana";
+        document.getElementById("aboutTitle").innerText = "Za Ife";
+        document.getElementById("aboutText").innerText = "Bleu Kids imapereka maphunziro abwino ndi chitetezo kwa ana.";
+        currentLang = "ch";
+    }else{
+        document.getElementById("heroText").innerText = "Welcome to Bleu Kids Primary School";
+        document.getElementById("heroSub").innerText = "Building Bright Futures for Malawi";
+        document.getElementById("aboutTitle").innerText = "About Us";
+        document.getElementById("aboutText").innerText = "Bleu Kids Primary School is dedicated to providing quality education in a safe environment.";
+        currentLang = "en";
+    }
+}
+function submitForm(){
+    alert("Message sent successfully!");
+    return false;
+}
+</script>
+</body>
+</html>
